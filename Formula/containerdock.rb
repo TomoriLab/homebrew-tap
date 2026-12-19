@@ -1,9 +1,9 @@
 class Containerdock < Formula
   desc "Rootless Docker runtime for Apple silicon using Apple container"
   homepage "https://github.com/TomoriLab/containerdock"
-  url "https://codeload.github.com/TomoriLab/containerdock/tar.gz/c04cfe951d85f6bf1bd0b9eb1699d76b009e3d4b"
-  version "0.1.0-20261129-1795922652"
-  sha256 "414b54fd02fcfdaf4121dcbd5beb34d0072e5c5559155921fdaad1b18d109381"
+  url "https://codeload.github.com/TomoriLab/containerdock/tar.gz/16d69a4ea6298f5c2634b8d5f62b11abfdf0f837"
+  version "0.1.0"
+  sha256 "d278727f277566a199683065b98c471ce4aaba8a86ddfc684a8da1a5d0d7eba7"
   license "MIT"
 
   depends_on xcode: ["26.0", :build]
@@ -38,6 +38,6 @@ class Containerdock < Formula
     assert_match "containerdock start", shell_output("#{bin}/containerdock --help")
     assert_predicate bin/"nerdctl", :executable?
     archive = libexec/"containerdock_ContainerDockCLI.bundle/Contents/Resources/containerdock-guest-arm64.oci.tar"
-    assert_equal "6a7ab7ea2e63986e3e40c87f88d782956b5ac3fe2536ed01e725f263e8076cf7", archive.sha256
+    assert_equal "d2b5d099a2e3570e60c9ec46a28fafbe933b8553cbe06d863064cc9e44f2e09f", archive.sha256
   end
 end
