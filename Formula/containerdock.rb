@@ -24,7 +24,7 @@ class Containerdock < Formula
 
   def caveats
     <<~EOS
-      This snapshot requires Apple container service 1.7.1. Start the service
+      This snapshot requires Apple container service 1.8.0. Start the service
       and initialize your default profile before the first Docker workload:
 
         container system start
