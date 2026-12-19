@@ -12,6 +12,7 @@ class Containerdock < Formula
   depends_on "docker"
   depends_on macos: :tahoe
 
+  env :std
   allow_network_access! :build
 
   def install
