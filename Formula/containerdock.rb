@@ -1,9 +1,9 @@
 class Containerdock < Formula
   desc "Rootless Docker runtime for Apple silicon using Apple container"
   homepage "https://github.com/TomoriLab/containerdock"
-  url "https://codeload.github.com/TomoriLab/containerdock/tar.gz/16d69a4ea6298f5c2634b8d5f62b11abfdf0f837"
-  version "0.1.0"
-  sha256 "d278727f277566a199683065b98c471ce4aaba8a86ddfc684a8da1a5d0d7eba7"
+  url "https://codeload.github.com/TomoriLab/containerdock/tar.gz/00861339793f0da8893d61103038fa1bd4863cbc"
+  version "0.1.1"
+  sha256 "52eb9b40bab7bee336797d7a3dc8480d0b39652aec2f6865dc14480756ff7f4d"
   license "MIT"
 
   depends_on xcode: ["26.0", :build]
